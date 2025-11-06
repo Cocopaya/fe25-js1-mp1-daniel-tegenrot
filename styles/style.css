@@ -1,0 +1,36 @@
+h3.row {
+  color: blue;
+  text-align: center;
+}
+
+.container {
+  border: 1px solid black;
+  padding: 5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container ul {
+  background-color: lightblue;
+  padding: 0.5rem;
+  list-style: none;
+  width: 3rem;
+}
+
+ul li.blackBackground {
+  background-color: black;
+  color: white;
+}
+
+ul li.whiteBackground {
+  background-color: white;
+  color: black;
+}
+
+.container ul:nth-child(2) {
+  text-align: center;
+}
+
+.container ul:nth-child(3) {
+  text-align: right;
+}
